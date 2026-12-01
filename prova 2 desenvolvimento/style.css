@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow: hidden; /* Garante que não apareça barra de rolagem */
+}
+
+
+.tela-principal {
+    position: relative;
+    width: 1024px;
+    height: 580px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #000000;
+}
+
+
+.menu-personagens {
+    position: absolute;
+    top: 20px;
+    left: 35px;
+    width: 320px;
+    height: 46px;
+}
+
+.aba-personagem {
+    position: absolute;
+    top: 0;
+    height: 46px;
+    border: 1px solid #3a3a3a;
+    background-color: #050505;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.aba-leon {
+    left: 0;
+    width: 160px;
+}
+
+.aba-jill {
+    left: 166px;
+    width: 135px;
+}
+
+.aba-personagem span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    padding-bottom: 3px;
+}
+
+.aba-ativa {
+    border-color: #666666;
+}
+
+.aba-ativa span {
+    border-bottom: 2px solid #ffffff;
+}
+
+.aba-personagem:hover {
+    border-color: #888888;
+}
+
+
+.painel-personagem {
+    position: absolute;
+    top: 105px;
+    left: 35px;
+    width: 390px;
+    height: 390px;
+}
+
+.foto-personagem {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.painel-inventario {
+    position: absolute;
+    top: 95px;
+    left: 445px;
+    width: 545px;
+    height: 410px;
+}
+
+.titulo-inventario {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 19px;
+    font-weight: bold;
+    color: #f0f0f0;
+}
+
+.grade-slots {
+    position: absolute;
+    top: 38px;
+    left: 0;
+    width: 545px;
+    height: 350px;
+}
+
+
+.slot {
+    position: absolute;
+    width: 175px;
+    height: 166px;
+    border: 1px solid #3a3a3a;
+    background-color: #000000;
+}
+
+/* Linha 1 */
+.slot-1 {
+    top: 0;
+    left: 0;
+}
+
+.slot-2 {
+    top: 0;
+    left: 183px;
+}
+
+.slot-3 {
+    top: 0;
+    left: 366px;
+}
+
+/* Linha 2 */
+.slot-4 {
+    top: 174px;
+    left: 0;
+}
+
+.slot-5 {
+    top: 174px;
+    left: 183px;
+}
+
+.slot-6 {
+    top: 174px;
+    left: 366px;
+}
+
+
+.item-imagem {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 125px;
+    max-height: 110px;
+}
+
+
+.contador-item {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 34px;
+    height: 24px;
+    line-height: 22px;
+    text-align: center;
+    border: 1px solid #555555;
+    background-color: #080808;
+    color: #2ecc40;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.contador-vermelho {
+    color: #e74c3c;
+}
+
+
+.icone-equipado {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 22px;
+    height: 22px;
+    line-height: 20px;
+    text-align: center;
+    border: 1px solid #999999;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+.icone-check {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 22px;
+    height: 22px;
+}
+
+.icone-check svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    fill: #888888;
+}
+
+
+.slot-vazio {
+    border: 1px dashed #3a3a3a;
+}
+
+
+.sinal-mais {
+    position: absolute;
+    top: 56px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 22px;
+    height: 22px;
+}
+
+.sinal-mais svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    fill: #999999;
+}
+
+.texto-vazio {
+    position: absolute;
+    top: 86px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: #888888;
+    white-space: nowrap;
+}
